@@ -105,12 +105,12 @@ App.tsx       App entry point and navigation
 
 ## Workshop Resources
 
-| Resource | Description |
-| --- | --- |
-| [Water Reminder Prompt List](water-reminder-prompt-list.md) | Structured AI prompts for building the app from initial setup through testing and refinement. |
-| [Water Reminder Workshop Workflow](water-reminder-workshop-workflow.md) | Workshop agenda, learning outcomes, live-build sequence, testing guidance, and next steps. |
-| [Workshop Presentation](Mobile_App_Development_with_AI_Water_Reminder_Workshop.pptx) | Presentation deck used to introduce the concepts and guide the workshop. |
-| [Useful Links](link.txt) | References for GitHub Copilot, React Native, Expo, React Navigation, Expo Go, and AsyncStorage. |
+| Resource                                                                             | Description                                                                                     |
+| ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
+| [Water Reminder Prompt List](water-reminder-prompt-list.md)                          | Structured AI prompts for building the app from initial setup through testing and refinement.   |
+| [Water Reminder Workshop Workflow](water-reminder-workshop-workflow.md)              | Workshop agenda, learning outcomes, live-build sequence, testing guidance, and next steps.      |
+| [Workshop Presentation](Mobile_App_Development_with_AI_Water_Reminder_Workshop.pptx) | Presentation deck used to introduce the concepts and guide the workshop.                        |
+| [Useful Links](link.txt)                                                             | References for GitHub Copilot, React Native, Expo, React Navigation, Expo Go, and AsyncStorage. |
 
 ## Publishing Notes
 
@@ -127,103 +127,83 @@ See [LICENSE](LICENSE) for licensing information.
     <img
       src="https://www.zero2hero.training/training-assets/zero2hero-logo.png"
       alt="zero2hero.training"
-      width="180"
+      width="220"
     />
   </a>
 
-  <h2>Build skills. Build confidence. Build your IT career.</h2>
+  <h2>Go from zero to your first IT role</h2>
 
   <p>
     Helping beginners and career changers land their first IT job through
-    <strong>Vibe Coding, Generative AI, bootcamps, hands-on training, and mock interviews.</strong>
+    <strong>Vibe Coding, Generative AI, bootcamps, hands-on training,</strong>
+    and <strong>mock interviews</strong>.
   </p>
 
   <p>
-    <a href="https://zero2hero.training"><strong>Visit zero2hero.training →</strong></a>
+    <a href="https://zero2hero.training"><strong>Explore training at zero2hero.training →</strong></a>
   </p>
 </div>
 
+### Learn with zero2hero.training
+
+| Workshops                                 | Training                               | Bootcamps                                  |
+| ----------------------------------------- | -------------------------------------- | ------------------------------------------ |
+| Vibe Coding for Beginners                 | Git, GitHub, Jira & Agile Starter Pack | ⭐ **First IT Job Bootcamp (Recommended)** |
+| Prompt Engineering for Builders           | First IT Job Preparation with AI       | Complete SDLC, Scrum, Agile, Git & Jira    |
+| AEO, GEO & AI Search Optimization         | PostgreSQL & Database Design           | Confluence, Slack & Code Review            |
+| Instagram & LinkedIn AI Automation        | MongoDB & Database Design              | Release Management & CI/CD                 |
+| Mobile App Development with Vibe Coding   | Node.js for REST APIs & Microservices  | Full-Stack Development Intensive           |
+| Web Development with Vibe Coding          | TypeScript & JavaScript                | Frontend Development Intensive             |
+| Microservice Development with Vibe Coding | ReactJS                                | Backend Development Intensive              |
+| Database Design with Vibe Coding          | Java & Spring Boot                     | DevOps & Cloud Engineering Path            |
+| Arduino & IoT for Beginners               | Testing: Jest, Postman & API Quality   |                                            |
+|                                           | JavaScript for AI & Automation         |                                            |
+
 <details>
-<summary><strong>Explore our courses, workshops, bootcamps, events, and career services</strong></summary>
+<summary><strong>Events, career support, and consultation</strong></summary>
 
-### Workshops
+#### Events
 
-- Vibe Coding for Beginners
-- Prompt Engineering for Builders
-- AEO, GEO & AI Search Optimisation
-- Instagram & LinkedIn AI Automation
-- Mobile App Development with Vibe Coding
-- Web Development with Vibe Coding
-- Microservice Development with Vibe Coding
-- Database Design with Vibe Coding
-- Arduino & IoT for Beginners
+- **Silicon Valley Trends** — current technology and industry direction
+- **AI-First Approach** — practical AI adoption and implementation
+- **Career Changers** — guidance for moving into technology
+- **Real-World Skills** — hands-on, job-relevant learning
 
-### Training
+#### Consultation
 
-- Git, GitHub, Jira & Agile Starter Pack
-- First IT Job Preparation with AI
-- PostgreSQL & Database Design
-- MongoDB & Database Design
-- Node.js for REST APIs & Microservice Development
-- TypeScript
-- JavaScript
-- ReactJS
-- Java & Spring Boot
-- Testing: Jest, Postman & API Quality
-- JavaScript for AI & Automation
-
-### Bootcamps
-
-- ⭐ **First IT Job Bootcamp — Recommended**
-- Complete SDLC, Scrum, Agile, Git & Jira
-- Confluence, Slack & Code Review
-- Release Management & CI/CD
-- Full-Stack Development Intensive
-- Front-End Development Intensive
-- Back-End Development Intensive
-- DevOps & Cloud Engineering Path
-
-### Events
-
-- Silicon Valley Trends
-- AI-First Approach
-- Career Changers
-- Real-World Skills
-
-### Consultation & Career Support
-
-- Career Coaching
-- Mentorship
-- CV Optimisation
-- Mock Interviews
-- Upskilling
-- Career Change Support
-- Career Ladder Planning
+- Career coaching and mentorship
+- CV optimisation and mock interviews
+- Upskilling and career-change planning
+- Career-ladder planning
 
 </details>
 
-### Connect with zero2hero.training
-
-| Channel | Link |
-| --- | --- |
-| Website | [zero2hero.training](https://zero2hero.training) |
-| YouTube | [zero2hero-meta](https://www.youtube.com/c/zero2hero-meta) |
-| Twitter / X | [@zero2hero_uk](https://twitter.com/zero2hero_uk) |
-| Instagram | [@zero2hero.training](https://www.instagram.com/zero2hero.training) |
-| LinkedIn | [Rasim Sen](https://www.linkedin.com/in/senrasim) |
-| Meetup | [zero2hero](https://www.meetup.com/zero2hero) |
-| Eventbrite | [zero2hero-meta](https://zero2hero-meta.eventbrite.com) |
-| WhatsApp | [+44 (0) 7470 914266](https://wa.me/447470914266) |
-| Email | [hello@zero2hero.training](mailto:hello@zero2hero.training) |
+### Connect with us
 
 <div align="center">
-  <p>
-    <strong>ZERO2HERO LIMITED</strong><br />
-    Founder: Rasim Sen<br />
-    Unit 15 Castle Square, 40 Elephant Road, London SE17 1EU
-  </p>
 
-  <p>
-    <sub>Learn practical skills for the AI-first technology industry.</sub>
-  </p>
+[![Website](https://img.shields.io/badge/Website-zero2hero.training-6C3CE1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zero2hero.training)
+[![YouTube](https://img.shields.io/badge/YouTube-zero2hero--meta-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/zero2hero-meta)
+[![Instagram](https://img.shields.io/badge/Instagram-zero2hero.training-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/zero2hero.training)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rasim_Sen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/senrasim)
+[![X / Twitter](https://img.shields.io/badge/X-zero2hero__uk-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/zero2hero_uk)
+[![Meetup](https://img.shields.io/badge/Meetup-zero2hero-ED1C40?style=for-the-badge&logo=meetup&logoColor=white)](https://www.meetup.com/zero2hero)
+[![Eventbrite](https://img.shields.io/badge/Eventbrite-zero2hero--meta-F05537?style=for-the-badge&logo=eventbrite&logoColor=white)](https://zero2hero-meta.eventbrite.com)
+
+</div>
+
+### Contact
+
+- **Email:** [hello@zero2hero.training](mailto:hello@zero2hero.training)
+- **WhatsApp:** [+44 (0) 7470 914266](https://wa.me/447470914266)
+- **Founder:** [Rasim Sen](https://www.linkedin.com/in/senrasim)
+- **Company:** ZERO2HERO LIMITED
+- **Address:** Unit 15 Castle Square, 40 Elephant Road, London SE17 1EU, United Kingdom
+
+<div align="center">
+  <sub>
+    Built for learners by
+    <a href="https://zero2hero.training"><strong>zero2hero.training</strong></a>
+    — practical skills for real-world technology careers.
+  </sub>
 </div>
