@@ -1,0 +1,6 @@
+https://github.com/features/copilot
+https://reactnative.dev/docs/environment-setup
+https://docs.expo.dev/get-started/set-up-your-environment/
+https://reactnavigation.org/docs/getting-started/
+https://expo.dev/go
+https://docs.expo.dev/versions/latest/sdk/async-storage/
